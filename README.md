@@ -15,7 +15,7 @@ Recognized for recruiting top talent, mentorship, and promoting a culture of col
 <br>01/2025 to Present  
 <br> Financial Services organization, embedded in Developer Experience</summary>
 
-- David focusses on cross platform relationships, identifying and illustrating unmet customer meeds, and making connections not just on product requirements but the business strategy and impact of decisions. This includes:
+- David focusses on cross platform relationships, identifying and illustrating unmet customer needs, and making connections not just on product requirements but the business strategy and impact of decisions. This includes:
 - Leads team of UX Researchers focussed on internal developer experience (DevX) tools and workflows supporting 20+ designers across 5 product pillars including CICD, testing, artificial intelligence (AI)
 - Standardized coaching, office hours, and democratization within DevX leading to an average of three consultations per week and empowering designers to execute evaluative research independently. 
 - Implemented scalable research frameworks for pilot studies and longitudinal advisory boards, streamlining research-operations and ongoing, iterative feedback mechanisms. 
