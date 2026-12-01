@@ -3,8 +3,7 @@
 * [Presentations & Publications](#presentations--publications)
 
 # Who is David Farkas?  
-Strategic User Experience (UX) Leader with experience building and leading high-performing teams. Instrumental in expanding UX research within Cisco IT and Bright MLS. Currently with Capital One driving strategic growth, aligning with organizational objectives, and scaling through artificial intelligence (AI) and research enablement. 
-Recognized for recruiting top talent, mentorship, and promoting a culture of collaboration and continuous learning. Experienced with interdisciplinary teams, in-house, and with agencies. Comfortable navigating complex projects and delivering innovative solutions across sectors. Passionate about driving business growth and representing the organization at industry events. 
+UX research and strategy leader who maps how work actually gets done and turns it into decisions. Builds and scales research practices, embeds with teams in regulated financial services and federal programs, and partners with engineering and AI/ML teams. Cut duplicate product offerings from 6 to 4 at Bright MLS and new research requests by 80% at Capital One by surfacing existing work through JTBD and agentic tooling. Recruited the first four researchers at Cisco. Co-author of *UX Research* (O'Reilly), author of *Collaborative Improv*, and cohost of Sensemaking Community History.
 
 ## Quick Links
 [Case Study - Evangelizing and Scaling Research](Case-Study-1-Evangelizing-Scaling-Research/README.md) | [Case Study - Cross Functional Leadership](Case-Study-2-Cross-Functional-Leadership/README.md) | [Agentic Skills & Gems](Sample-Gems/README.md)
@@ -15,14 +14,15 @@ Recognized for recruiting top talent, mentorship, and promoting a culture of col
 <br>01/2025 to Present  
 <br> Financial Services organization, embedded in Developer Experience</summary>
 
-- David focusses on cross platform relationships, identifying and illustrating unmet customer needs, and making connections not just on product requirements but the business strategy and impact of decisions. This includes:
-- Leads team of UX Researchers focussed on internal developer experience (DevX) tools and workflows supporting 20+ designers across 5 product pillars including CICD, testing, artificial intelligence (AI)
+Embedded with Developer Experience teams in a regulated financial institution, mapping workflows and unmet needs and connecting them to business strategy and impact. This includes:
+- Leads team of UX Researchers focused on internal developer experience (DevX) tools and workflows supporting 20+ designers across 5 product pillars including CI/CD, testing, artificial intelligence (AI). 
 - Standardized coaching, office hours, and democratization within DevX leading to an average of three consultations per week and empowering designers to execute evaluative research independently. 
 - Implemented scalable research frameworks for pilot studies and longitudinal advisory boards, streamlining research-operations and ongoing, iterative feedback mechanisms. 
-- Collaborated in research-vendor identification and informed ResOps practices and standards. 
-- Planned and executed qualitative research to uncover authoring and discovery needs around knowledge management informing a formal Jobs to be Done (JTBD) study following Strategyn’s playbook. 
-- Partners with AIML and eData research and product partners on shared understanding of user needs. 
-- Accelerated standardization of research outputs, streamlining heuristic analysis and retrieval with support of Claude Code via organization, team, and custom skills. 
+- Led qualitative research and formal JTBD discovery (Strategyn playbook) to find root causes of friction in knowledge authoring and discovery, informing prioritization and scope. 
+- Partner with product managers, engineering, AI/ML, eData, and ResearchOps teams across product pillars, turning research into shared requirements and business strategy.
+- Run AI-enabled POCs and build reusable workforce multipliers [public examples](Sample-Gems/README.md) that remove repetitive manual steps in synthesis, heuristic analysis, and insight retrieval.
+- Audited 500+ research requests to surface existing work and knowledge, cutting new requests by 80%.
+- Triangulate UMUX-Lite, developer sentiment surveys, Slack listening, and continuous discovery interviews across developer tools and 5 DevX pillars, finding root causes that shape roadmaps.
 </details>
 
 <details>
@@ -31,9 +31,9 @@ Recognized for recruiting top talent, mentorship, and promoting a culture of col
 <br>Real Estate, Multiple Listing Services supporting real estate professionals </summary>
 
 - Led design and research through collaboration with Customer Advocacy, Marketing, and Product teams.
-- Introduced Jobs To Be Done framework, drafting end-to-end ecosystem / journey map supporting business prioritization, feature intake, and product roadmaps reducing duplicative product offerings. 
+- Introduced Jobs to Be Done and a 9-phase end-to-end job map, plotting every product to show where needs were over-served or unserved, cutting duplicate offerings from 6 to 4 and directing funding to two unserved phases.
 - Identified and onboarded vendors for research ops (e.g., Maze) tripling generative and evaluative research. 
-- Implemented ongoing research rituals informing marketing, customer advocacy, and business needs. 
+- Launched monthly customer listening sessions open to the full product team, winning product manager buy-in so customer feedback reached roadmap decisions. Ran the program hands-on by directing interviews, card sorts, and both moderated and unmoderated studies. 
 </details>
 
 <details>
@@ -44,11 +44,11 @@ Recognized for recruiting top talent, mentorship, and promoting a culture of col
 
 - Recruited and onboarded three UX Designers, leading a team of 10 UX designers. Championed promotion of three (of seven) direct hires in the first year, highlighting talent development and retention. 
 - Established new research practice recruiting the first four researchers.
-Partnered with product design, strategy, engineering, and business stakeholders to explore, define, prioritize, and validate internal seller-tool workflows improving business alignment and process efficiencies. 
+- Partnered with product design, strategy, engineering, and business stakeholders to explore, define, prioritize, and validate internal seller-tool workflows improving business alignment and process efficiencies. 
 - Implemented team-wide knowledge base (wiki) demonstrating research findings and providing self-service tools. 
-Scaled ResearchOps, partnering on implementation of Qualtrics, User Testing, Optimal Workshop, and CSAT metrics. 
+- Scaled ResearchOps (ResOps), partnering on implementation of Qualtrics, UserTesting, Optimal Workshop, and CSAT metrics. 
 - Implemented a biannual perceptions survey deployed to stakeholders to evaluate team’s impact. The survey measured a 15% increase in positive sentiment and repeat engagement in the period between FY23 Q4 and FY24 Q2. 
-Empowered 100% of designers to conduct evaluative research, resulting in a 50% increase in planning for generative research. This informed decisions, independent practice, and improved product outcomes.
+- Empowered 100% of designers to conduct evaluative research, resulting in a 50% increase in planning for generative research. This informed decisions, independent practice, and improved product outcomes.
 </details>
 
 <details>
@@ -57,11 +57,11 @@ Empowered 100% of designers to conduct evaluative research, resulting in a 50% i
 <br> Government contractor 
  </summary>
 
-- Optimized UX research for NOAA including mixed methods and evaluative research. 
+- Led mixed-methods and evaluative research for federal programs including NOAA and Medicaid's Children's Health Insurance Program (CHIP) programs. 
 - Coordinated heuristic evaluation leading to increased efficiencies for service design and digital experience. 
-Managed a team of three UX researchers, acting as product manager on teams of 5 to 15 individuals.  
+- Managed a team of three UX researchers, acting as product manager on teams of 5 to 15 individuals.  
 - Contributed to tech challenges and business development ranging from $5M to $50M value. 
-Introduced streamlined product vision workshop for distributed team collaboration.
+- Introduced streamlined product vision workshop for distributed team collaboration.
 </details>
 
 <details>
@@ -72,10 +72,10 @@ Introduced streamlined product vision workshop for distributed team collaboratio
 
 - Led project teams through research, strategy, and designs for clients in health, financial, and e-commerce sectors.
 - Harmonized schedules and deliverables for global teams, resulting in improved collaboration, streamlined processes, and enhanced customer experience. Coordinated enhancements for Tier 1 and 2 Help Desk workflow and interface. 
-- Managed individual practitioners and coached through promotion cycle while while adjusting to project priorities.  
+- Managed individual practitioners and coached through promotion cycle while adjusting to project priorities.  
 
 **Senior UX Designer, 03/2014 to 01/2017**
-- Performed qualitative and ethnographic research, designed information architecture, wireframes and prototypes while facilitating client strategy sessions and workshops. 
+- Performed qualitative and ethnographic research, designed information architecture, wireframes and prototypes while facilitating client strategy sessions and workshops leveraging digital tools (Lucid, Mural, Miro). 
 - Planned and facilitated multi-stream research initiatives including pharmaceutical, financial services, wealth management, dashboards, and e-commerce platforms.
 </details>
 
@@ -91,9 +91,9 @@ Additional Experience
 </details>
 
 ## Key Strengths & Skills
-**Leadership:** Collaboration, Prioritization, Product Management, Product Strategy, Product Vision, Public Speaking, Staffing, Talent Development, Team Management 
+**Leadership:** Collaboration, Prioritization, Product Management, Product Strategy, Product Vision, Public Speaking, Staffing, Stakeholder Alignment, Talent Development, Team Management 
 
-**UX Research & Strategy:** Contextual Inquiry, Emerging Tech, Artificial Intelligence (AI, Gemini, Claude Code), Experience/Journey Maps, Heuristic Analysis, Information Architecture, JIRA, Jobs to Be Done (JTBD), Mixed Methods, Personas, Research Analysis, Scaling Research, Service Design, Strategic Planning, Transformation Design, UX Research, UX Strategy, Workshop Facilitation
+**UX Research & Strategy:** Contextual Inquiry, Data Triangulation, Emerging Tech, Artificial Intelligence (AI, Gemini, Claude Code), Experience/Journey Maps, Heuristic Analysis, Information Architecture, JIRA, Jobs to Be Done (JTBD), Mixed Methods, Personas, Research Analysis, Root Cause Analysis, Scaling Research, Service Design, Strategic Planning, Transformation Design, UMUX-Lite, UX Research, UX Strategy, Workshop Facilitation
 
 ## Presentations & Publications 
 **[Sensemaking Community History](https://www.thesensemakersclub.com/sensemaking-community-history)** 
