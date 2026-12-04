@@ -20,7 +20,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 - Implemented scalable research frameworks for pilot studies and longitudinal advisory boards, streamlining research-operations and ongoing, iterative feedback mechanisms. 
 - Led qualitative research and formal JTBD discovery (Strategyn playbook) to find root causes of friction in knowledge authoring and discovery, informing prioritization and scope. 
 - Partner with product managers, engineering, AI/ML, eData, and ResearchOps teams across product pillars, turning research into shared requirements and business strategy.
-- Run AI-enabled POCs and build reusable workforce multipliers [public examples](Sample-Gems/README.md) that remove repetitive manual steps in synthesis, heuristic analysis, and insight retrieval.
+- Run AI-enabled POCs and build reusable workfoorc multiplers [public examples](Sample-Gems/README.md) that remove repetitive manual steps in synthesis, heuristic analysis, overlap detection, weekly status, and insight retrieval saving estimated 5-10 hours per team each week with adoption across 5+ departments.
 - Audited 500+ research requests to surface existing work and knowledge, cutting new requests by 80%.
 - Triangulate UMUX-Lite, developer sentiment surveys, Slack listening, and continuous discovery interviews across developer tools and 5 DevX pillars, finding root causes that shape roadmaps.
 </details>
@@ -33,7 +33,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 - Led design and research through collaboration with Customer Advocacy, Marketing, and Product teams.
 - Introduced Jobs to Be Done and a 9-phase end-to-end job map, plotting every product to show where needs were over-served or unserved, cutting duplicate offerings from 6 to 4 and directing funding to two unserved phases.
 - Identified and onboarded vendors for research ops (e.g., Maze) tripling generative and evaluative research. 
-- Launched monthly customer listening sessions open to the full product team, winning product manager buy-in so customer feedback reached roadmap decisions. Ran the program hands-on by directing interviews, card sorts, and both moderated and unmoderated studies. 
+- Launched monthly customer listening sessions open to the full product team, winning product manager buy-in so customer feedback reached roadmap decisions. Ran the program hands-on by conducting interviews, card sorts, and both moderated and unmoderated studies. 
 </details>
 
 <details>
@@ -57,8 +57,8 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 <br> Government contractor 
  </summary>
 
-- Led mixed-methods and evaluative research for federal programs including NOAA and Medicaid's Children's Health Insurance Program (CHIP) programs. 
-- Coordinated heuristic evaluation leading to increased efficiencies for service design and digital experience. 
+- Led mixed-methods and evaluative research for federal programs including NOAA and Medicaid's Children's Health Insurance Program (CHIP). 
+- Conducted heuristic evaluations and service design analysis identifying root causes of bottlenecks.
 - Managed a team of three UX researchers, acting as product manager on teams of 5 to 15 individuals.  
 - Contributed to tech challenges and business development ranging from $5M to $50M value. 
 - Introduced streamlined product vision workshop for distributed team collaboration.
@@ -93,7 +93,7 @@ Additional Experience
 ## Key Strengths & Skills
 **Leadership:** Collaboration, Prioritization, Product Management, Product Strategy, Product Vision, Public Speaking, Staffing, Stakeholder Alignment, Talent Development, Team Management 
 
-**UX Research & Strategy:** Contextual Inquiry, Data Triangulation, Emerging Tech, Artificial Intelligence (AI, Gemini, Claude Code), Experience/Journey Maps, Heuristic Analysis, Information Architecture, JIRA, Jobs to Be Done (JTBD), Mixed Methods, Personas, Research Analysis, Root Cause Analysis, Scaling Research, Service Design, Strategic Planning, Transformation Design, UMUX-Lite, UX Research, UX Strategy, Workshop Facilitation
+**UX Research & Strategy:** Contextual Inquiry, Continuous Discovery, Data Triangulation, Emerging Tech, Artificial Intelligence (AI, Gemini, Claude Code), Experience/Journey Maps, Heuristic Analysis, Information Architecture, JIRA, Jobs to Be Done (JTBD), Mixed Methods, Personas, Research Analysis, Root Cause Analysis, Scaling Research, Service Design, Strategic Planning, Transformation Design, UMUX-Lite, UX Research, UX Strategy, Workshop Facilitation
 
 ## Presentations & Publications 
 **[Sensemaking Community History](https://www.thesensemakersclub.com/sensemaking-community-history)** 
