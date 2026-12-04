@@ -66,7 +66,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 
 <details>
 <summary>EPAM, Philadelphia, PA, Associate Director, 
-<br>(IT Services and Consulting, UX) 
+<br>IT Services and Consulting, UX
 <br> 01/2017 to 06/2020
 </summary>
 
