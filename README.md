@@ -20,7 +20,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 - Implemented scalable research frameworks for pilot studies and longitudinal advisory boards, streamlining research-operations and ongoing, iterative feedback mechanisms. 
 - Led qualitative research and formal JTBD discovery (Strategyn playbook) to find root causes of friction in knowledge authoring and discovery, informing prioritization and scope. 
 - Partner with product managers, engineering, AI/ML, eData, and ResearchOps teams across product pillars, turning research into shared requirements and business strategy.
-- Run AI-enabled POCs and build reusable workfoorc multiplers [public examples](Sample-Gems/README.md) that remove repetitive manual steps in synthesis, heuristic analysis, overlap detection, weekly status, and insight retrieval saving estimated 5-10 hours per team each week with adoption across 5+ departments.
+- Run AI-enabled POCs and build reusable workforce multiplers [public examples](Sample-Gems/README.md) that remove repetitive manual steps in synthesis, heuristic analysis, overlap detection, weekly status, and insight retrieval saving estimated 5-10 hours per team each week with adoption across 5+ departments.
 - Audited 500+ research requests to surface existing work and knowledge, cutting new requests by 80%.
 - Triangulate UMUX-Lite, developer sentiment surveys, Slack listening, and continuous discovery interviews across developer tools and 5 DevX pillars, finding root causes that shape roadmaps.
 </details>
