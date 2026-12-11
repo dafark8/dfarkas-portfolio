@@ -6,7 +6,14 @@
 UX research and strategy leader who maps how work actually gets done and turns it into decisions. Builds and scales research practices, embeds with teams in regulated financial services and federal programs, and partners with engineering and AI/ML teams. Cut duplicate product offerings from 6 to 4 at Bright MLS and new research requests by 80% at Capital One by surfacing existing work through JTBD and agentic tooling. Recruited the first four researchers at Cisco. Co-author of *UX Research* (O'Reilly), author of *Collaborative Improv*, and cohost of Sensemaking Community History.
 
 ## Quick Links
-[Evangelizing and Scaling Research](Case-Study-1-Evangelizing-Scaling-Research/README.md) | [Cross Functional Leadership](Case-Study-2-Cross-Functional-Leadership/README.md) | [Agentic Skills & Gems](Sample-Gems/README.md) | [Using Jobs to Be Done to Focus a Portfolio](Case-Study-3-Jobs-to-be-Done/README.md) | [Agentic ResOps](Case-Study-4-Agentic-ResOps/README.md)
+### Case Studies 
+[Evangelizing and Scaling Research](Case-Study-1-Evangelizing-Scaling-Research/README.md) | 
+[Cross Functional Leadership](Case-Study-2-Cross-Functional-Leadership/README.md) | 
+[Using Jobs to Be Done to Focus a Portfolio](Case-Study-3-Jobs-to-be-Done/README.md) | 
+[Agentic ResOps](Case-Study-4-Agentic-ResOps/README.md) 
+
+### Resources
+[Agentic Skills & Gems](Sample-Gems/README.md)  
 
 ## Work History 
 <details>
