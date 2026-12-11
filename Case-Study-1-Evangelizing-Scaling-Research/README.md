@@ -2,51 +2,56 @@
 # Evangelizing and Scaling Research
 
 ## Executive Summary 
-Across my career, I have joined teams undergoing significant team growth and changes. 
+Across my career, I have joined teams in the middle of significant growth and changes. 
 
-At **Cisco** (2022) I joined the Lifecycle Transformation Design team undergroing significant team growth (doubling from 20 to 40 pracitioners). 
+At **Cisco** (2022) I joined the Workforce Experience team (part of Cisco IT) as it doubled from 20 to 40 practitioners.  
 
 At **Bright MLS** (2024) I joined a reactive, pixel-first design team seeking to shift to more proactive, research and customer-backed decision making and processes. 
 
-And with **Capital One** (2025) I joined the matrix'd research organization supporting shifting democratization needs, spanning portfolios, and addressing emerging technology (Artifical Intelligence). 
+And with **Capital One** (2025) I joined the matrixed research organization supporting shifting democratization needs, spanning portfolios, and addressing emerging technology (Artificial Intelligence). 
 
-In all three cases I was tasked with leading, fostering, and growing teams of high performing individuals while empowering non-researchers to learn the skills necessary to scale and "do more with less" 
+In all three cases I was tasked with leading, fostering, and growing teams of high performing individuals while empowering non-researchers to learn the skills necessary to scale and "do more with less". 
 
 ## Approach (The What) 
-While each organization was met with their own unique challenges and opportunities, my approach consistently started with fact-finding. Understanding how business, software development and definition, design, and research occur. 
+Each organization had its own challenges and opportunities, but my approach was consistent:
 
-From there I worked to scale democratization trainings and practices according to available tooling, organizational maturity, and ovearll appetite by my partners. 
+1. **Fact-find first.** Learn how the business, product, design, and engineering actually work before proposing anything.
+2. **Match enablement to maturity.** Start with what the organization can absorb, whether that is office hours and templates, self-service training, or something else.
+3. **Measure it.** Track whether people come back and whether research changes decisions, not just how many studies ran.
+
+From there I scaled democratization training and practices to fit available tooling, organizational maturity, and overall partner appetite. 
 
 ## The Outcomes (The So What)
-At Cisco, my role shifted from managing 10+ UX Designers to a team (4) of UX Researchers. Training and coaching evolved to monthly research-led lunch and learn trainings and ongoing, open-door consulting by myself and the team. Key outputs included: 
-- Standardized capabilities decks 
-- Repeatable trainings 
-- A research community of practice elevating the team as experts paired with an organizational maturity model. 
+At Cisco, my role shifted from managing 10 UX designers to building a team of four UX researchers. Training evolved into monthly research-led lunch-and-learns and open-door consulting from me and the team. Key results included:
+- **100%** of designers enabled to run evaluative research on their own
+- **50%** increase in planning for generative research
+- A team wiki that made findings and tools self-service
+- Scaled ResearchOps with Qualtrics, UserTesting, Optimal Workshop, and CSAT metrics
 
-At Bright MLS, I worked direclty with product leads, joining monthly customer calls to deploy quick, iterative research studies and to communicate to our customer base how we are enacting change with their feedback. Key outputs included: 
-- Shifting existing design outputs to scalable design systems 
-- Scalable, repeatable voice of the customer program 
-- Positioning Design and Research as partners in the product development lifecycle 
+At Bright MLS, I worked directly with product leads, joining monthly customer calls to run quick, iterative studies and to show customers how we acted on their feedback. Key results included
+- Launched monthly listening sessions open to the full product team, and ran them hands-on (interviews, card sorts, moderated and unmoderated studies)
+- Onboarded research-ops tooling (e.g., Maze), tripling generative and evaluative research
+- Refactored a hand-updated monthly report into a design system editable in code
 
-And at Capital One, I currently work to scale democratization through facilitated and self-service training, collaborate across the business, leading to an increase of focussed research questions and actionable insights. Key outputs include: 
-- Growing list of agentic tools to augment research artifact creation 
-- Collaboration and scaling of democratized research training (white glove and self service modules)
+At Capital One, I scaled democratization in Developer Experience through facilitated and self-service training and collaborated across the business, leading to more focused research questions and actionable insights. Key results included:
+- Office hours and coaching averaging three consultations a week
+- Audited 500+ research requests to surface existing work, cutting new requests by 80%
+- Built Claude Code skills that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments [public examples](../Sample-Gems/README.md)
 
 ## The Impact (The Now What)
-While the impact varies across organization, in each case we were able to: 
+The impact varied by organization, but three themes held across all three: 
 
-- Tighten the loop (reduce time) between ideation and execution 
-- Expand knowledge by increasing the number of individual compelting research 
-- Increase the quality of research by providing standard tools, guardrails, and safety nets 
+- **Shorter loop from question to answer:** self-service skills and existing-work audits (80% fewer new requests at Capital One).
+- **More people doing research:** 100% of Cisco designers running evaluative research; Bright MLS research tripled.
+- **Better research, not just more:** standard tools, templates, and review guardrails, so democratized studies hold up.
 
-## Lesons Learned 
+## Lessons Learned 
 Most critically over these experiences, AI tools have become more embedded in our workflow. 
 
-While I started as an AI skeptic, I have quickly become an advocate as I see the value of leveraging Gemini Gems for evaluative reviews. This includes gems that: 
+While I started as an AI skeptic, I have quickly become an advocate as I see the value of leveraging Gemini Gems and Claude Code. This includes gems and skills that: 
 - Evaluate survey quality
 - Converse with researchers on refining quality research questions 
-- Crafting research needs into standard research approach documents 
-- and much more.  
-
+- Turn research needs into standard research plans 
+- Build workforce multipliers that flag duplicate work, draft progress updates, and organize workflows for individuals and teams
 
 [Back Home](../README.md)
