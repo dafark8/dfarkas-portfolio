@@ -28,7 +28,7 @@ At Cisco, my role shifted from managing 10 UX designers to building a team of fo
 - A team wiki that made findings and tools self-service
 - Scaled ResearchOps with Qualtrics, UserTesting, Optimal Workshop, and CSAT metrics
 
-At Bright MLS, I worked directly with product leads, joining monthly customer calls to run quick, iterative studies and to show customers how we acted on their feedback. Key results included
+At Bright MLS, I worked directly with product leads, joining monthly customer calls to run quick, iterative studies and to show customers how we acted on their feedback. Key results included:
 - Launched monthly listening sessions open to the full product team, and ran them hands-on (interviews, card sorts, moderated and unmoderated studies)
 - Onboarded research-ops tooling (e.g., Maze), tripling generative and evaluative research
 - Refactored a hand-updated monthly report into a design system editable in code
@@ -36,7 +36,7 @@ At Bright MLS, I worked directly with product leads, joining monthly customer ca
 At Capital One, I scaled democratization in Developer Experience through facilitated and self-service training and collaborated across the business, leading to more focused research questions and actionable insights. Key results included:
 - Office hours and coaching averaging three consultations a week
 - Audited 500+ research requests to surface existing work, cutting new requests by 80%
-- Built Claude Code skills that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments [public skills](../Skills/README.md)
+- Built Jira-based workforce multipliers (weekly status, research overlap) that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments, plus shareable research skills ([public skills](../Skills/README.md))
 
 ## The Impact (The Now What)
 The impact varied by organization, but three themes held across all three: 
