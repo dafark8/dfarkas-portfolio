@@ -39,6 +39,16 @@ I rebuilt personal versions of 13 skills, informed by organization drafts. Nine 
 
 **A design decision from the run: quote policy.** Coded notes produce summaries by default. The researcher confirms, per quoted passage, whether it is a direct quote. Three consistent answers in one file set that file's default. Moderator observations (italics) and team ideas (`IDEA`) are logged as researcher markup, never as participant wants or needs.
 
+## In Practice: Applying the Skills (in progress)
+Skills only matter if they hold up on real work. Two current examples, in general terms:
+
+- **A new discovery effort** (Enterprise Supplier Management, December 2026 to present). I'm the only full-time researcher, working with five part-time teammates. I run the project on a structured working model: files are long-term memory, every claim cites its source, conflicts are flagged rather than overwritten, and routines (session start, weekly condense, end of day) are written once instead of re-prompted. The AI proposes while I retain decision privileges.
+- **A measurement program design** (December 2026). I used my survey review skill to finalize the questions for a proposed quarterly product-experience survey and benchmark.
+
+**What I've learned so far:** AI review is only useful if a person can check it. When automated reviews of an interview guide grew too long to audit, I wrote the final guide myself. Length decided usefulness, not accuracy.
+
+I'll add results as the work moves forward.
+
 ## Lessons Learned
 - **Trust is the product.** Teams adopt AI tools they can check. Citing sources and re-anchoring on the original material is slower, but it's what earns repeat use.
 - **Structure beats tools.** The AI tools changed several times in a year; well-structured, tagged content kept working.

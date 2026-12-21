@@ -3,12 +3,14 @@
 # Cross-Functional Leadership
 
 ## Executive Summary 
-Across my career, I have joined teams immediately before or after a significant organizational change. At **Groundswell** I worked with UX leadership to write research into federal proposals, contributing to business development valued between $5M and $50M. At **Cisco** I built a dedicated research team after a reorg. At **Bright MLS** I moved the team from pushing pixels to clarifying intent. And at **Capital One** I helped scale the research team in the Developer Experience organization while connecting our work with eData and AI/ML teams across platforms.
+Across my career, I have joined teams immediately before or after a significant organizational change. At **Groundswell** I worked with UX leadership to write research into federal proposals, contributing to business development valued between $5M and $50M. At **Cisco** I built a dedicated research team after a reorg. At **Bright MLS** I moved the team from pushing pixels to clarifying intent. And at **Capital One** I helped scale the research team in the Developer Experience organization while connecting our work with eData and AI/ML teams across platforms. In my current role, I lead a new discovery effort as the only full-time researcher, coordinating five part-time teammates and a wider group of researchers running interviews in parallel.
 
 ## Approach (The What) 
 In each case, I started with the team, leveraging documents such as a *Today and Beyond* document to understand how my team and peers like to work and scaling to a *Team Vision / Charter*. 
 
 I completed this in conjunction with a series of deep dive 1:1s across my teams and the broader organizations to understand wants, needs, and motivations. (As an aside, people often ask how I feel about "leaving" research as I've moved into leadership. I still research. My scope has shifted to understanding the organization as much as the product.)
+
+At Capital One, I am leading research without a full team. I set up a shared working model within Claude Code with clear owners, one source of truth and a weekly rhythm, so people can contribute in short bursts without losing the thread. This includes daily startup tasks, aggregating meeting notes, and running a clear kanban todo board aggregating knowledge across Slack, Jira, meeting notes, and shared files. 
 
 ## The Outcomes (The So What)
 While different at each organization, some common threads have included: 

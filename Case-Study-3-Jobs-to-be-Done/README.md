@@ -41,5 +41,6 @@ And at Capital One this resulted in:
 - **The map is a negotiation tool, not a deliverable.** Its value came from putting every product on one shared picture, which made the hard consolidation conversation possible.
 - **Overlap hides in altitude.** Teams weren't duplicating features; they were solving the same need at different levels. A job map makes that visible in a way feature lists can't.
 - **Pair the map with a ritual.** The job map set direction; the monthly listening sessions kept it honest as the market changed.
+- **One map may not fit every executor.** In my current discovery work, different roles own different parts of the process. That points to several job maps, one per executor, rather than one map with each area as a step.
 
 [Back Home](../README.md)
