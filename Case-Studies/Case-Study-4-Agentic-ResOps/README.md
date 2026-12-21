@@ -2,9 +2,9 @@
 # Agentic Research Operations: Doing More with a Lean Team
 
 ## Executive Summary
-At **Capital One** (2025 to 2026), research demand in Developer Experience outpaced the team. Requests arrived for questions we had often already answered, and researchers spent hours on repetitive work: synthesis, heuristic reviews, status updates, finding past insights.
+At **Capital One** (2025 to 2026), research demand in Developer Experience outpaced team capacity. Requests arrived for questions we had often already answered, and researchers spent hours on repetitive work: synthesis, heuristic reviews, status updates, finding past insights.
 
-I treated this as a research-operations problem and built **agentic tools** to fix it. An audit of **500+ research requests** surfaced existing work and **cut new requests by 80%**. Jira-based workforce multipliers I built **save an estimated 5 to 10 hours per team each week**, with adoption across 5+ departments, and a set of shareable research skills covers the research process end to end. I've carried this approach into Capital One's Enterprise Supplier Management team, where agentic operations help a lean team move faster.
+I treated this as a research-operations problem and built **agentic tools** to fix it. An audit of **500+ research requests** surfaced existing work and **cut new requests by 80%**. I built Jira-based workforce multipliers **saving an estimated 5 to 10 hours per team each week**, with adoption across 5+ departments. In conjunction with my own and department research skills, we addressed the end to end research process. I've carried this approach into Capital One's Enterprise Supplier Management team, where agentic operations help a lean team move faster.
 
 ## Approach (The What)
 1. **Start with the work, not the tool.** I looked for the steps that were repetitive and rule-based enough to hand to an agent. They came from two places: senior leadership asking for weekly status and work-in-progress updates, and my own push to streamline intake and consultations.

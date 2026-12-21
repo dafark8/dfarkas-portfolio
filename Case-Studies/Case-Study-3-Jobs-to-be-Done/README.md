@@ -6,7 +6,7 @@ When I joined **Bright MLS** (2024), several product teams were each solving cus
 
 I introduced **Jobs to Be Done (JTBD)** and built a **9-phase end-to-end job map** of the customer's work. Plotting every product on that map showed where needs were over-served and where they were unserved. Leadership used it to consolidate duplicate offerings **from six to four** and to direct funding to **two phases no product supported**.
 
-I've since used a similar approach at **Capital One** (2025 to Present), running formal JTBD discovery (Strategyn playbook) on knowledge authoring and discovery to inform prioritization and scope. There, it helped align five product pillars across two lines of business on a shared vision.
+I've since used a similar approach at **Capital One** (2025 to Present), running formal JTBD discovery (Strategyn playbook) on knowledge authoring and discovery to inform prioritization and scope. There, it helped align five developer-oriented product pillars across two lines of business on a shared vision.
 
 ## Approach (The What)
 1. **Define the job, not the product.** At Bright MLS I framed the core job agents and brokers are trying to get done, independent of any product we sell. At Capital One, we widened the job executor from "developer" to "technical builder" including anyone who needs to ship scalable software efficiently.
@@ -18,7 +18,7 @@ I've since used a similar approach at **Capital One** (2025 to Present), running
    - Document why we would not support other areas, so "no" had a rationale
 
 
-   At Capital One, this work directly informed shifting from products to platforms for developer enablement tools and prioritization or converging of efforts. 
+At Capital One, this work directly informed shifting from products to platforms for developer enablement tools and prioritization or converging of efforts. 
 
 ## The Outcomes (The So What)
 At Bright MLS this resulted in: 
