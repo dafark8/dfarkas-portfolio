@@ -1,4 +1,4 @@
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)
 
 # Cross-Functional Leadership
 
@@ -32,4 +32,4 @@ As I progressed through my roles, I partnered with my direct leadership and coll
 
 Setting others up to succeed is the most reliable way I've found to evangelize and scale research. A rising tide really does lift all boats.
 
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)

@@ -1,4 +1,4 @@
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)
 # Evangelizing and Scaling Research
 
 ## Executive Summary 
@@ -36,7 +36,7 @@ At Bright MLS, I worked directly with product leads, joining monthly customer ca
 At Capital One, I scaled democratization in Developer Experience through facilitated and self-service training and collaborated across the business, leading to more focused research questions and actionable insights. Key results included:
 - Office hours and coaching averaging three consultations a week
 - Audited 500+ research requests to surface existing work, cutting new requests by 80%
-- Built Jira-based workforce multipliers (weekly status, research overlap) that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments, plus shareable research skills ([public skills](../Skills/README.md))
+- Built Jira-based workforce multipliers (weekly status, research overlap) that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments, plus shareable research skills ([public skills](../../Skills/README.md))
 
 ## The Impact (The Now What)
 The impact varied by organization, but three themes held across all three: 
@@ -54,4 +54,4 @@ While I started as an AI skeptic, I have quickly become an advocate as I see the
 - Turn research needs into standard research plans 
 - Build workforce multipliers that flag duplicate work, draft progress updates, and organize workflows for individuals and teams
 
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)

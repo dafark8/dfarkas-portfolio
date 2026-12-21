@@ -1,4 +1,4 @@
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)
 # Agentic Research Operations: Doing More with a Lean Team
 
 ## Executive Summary
@@ -9,7 +9,7 @@ I treated this as a research-operations problem and built **agentic tools** to f
 ## Approach (The What)
 1. **Start with the work, not the tool.** I looked for the steps that were repetitive and rule-based enough to hand to an agent. They came from two places: senior leadership asking for weekly status and work-in-progress updates, and my own push to streamline intake and consultations.
 2. **Audit what we already know.** Using agentic tooling and Jobs to Be Done framing, I audited 500+ research requests and matched them to existing studies and knowledge. I paired the audit with mapping and prioritization exercises that looked at dependencies and cross-referenced known data (See [Case Study 3](../Case-Study-3-Jobs-to-be-Done/README.md))
-3. **Build small, reusable tools.** I built workforce multipliers for weekly status and research overlap (Jira-based, used internally) and research skills for planning, discussion guides, surveys, synthesis, heuristic review, and insights-to-action. My public versions are in [Skills](https://github.com/dafark8/dfarkas-portfolio/blob/main/Skills/README.md).
+3. **Build small, reusable tools.** I built workforce multipliers for weekly status and research overlap (Jira-based, used internally) and research skills for planning, discussion guides, surveys, synthesis, heuristic review, and insights-to-action. My public versions are in [Agentic Skills](../../Skills/README.md).
 4. **Stay tool-agnostic.** I stored the work in plain, structured markdown with consistent front matter and tags, so it works across AI tools and survives tool changes.
 5. **Keep a person in the loop.** Every skill expects human review, and outputs point back to their sources so researchers can check them.
 
@@ -25,7 +25,7 @@ I treated this as a research-operations problem and built **agentic tools** to f
 - **A lean team scales.** The same tools now support a new, smaller team in Enterprise Supplier Management.
 
 ## Testing the Skills (December 2026)
-I rebuilt personal versions of 13 skills, informed by organization drafts. Nine are public in [Skills](../Skills/README.md). Three are flagged `[INCOMPLETE]` rather than faked; two of those stay local until finished.
+I rebuilt personal versions of 13 skills, informed by organization drafts. Nine are public in [Agentic Skills](../../Skills/README.md). Three are flagged `[INCOMPLETE]` rather than faked; two of those stay local until finished.
 
 **How I tested.** A fictional study (no real data), run through the core skill chain in a 16-stage conversational walkthrough, with three edge checks for rule-level behavior. I logged every issue in a structured feedback file. Skills were not edited during the run.
 
@@ -55,4 +55,4 @@ I'll add results as the work moves forward.
 - **Adoption spreads through usefulness.** The skills spread because they saved someone an afternoon, not because anyone was told to use them.
 
 
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)

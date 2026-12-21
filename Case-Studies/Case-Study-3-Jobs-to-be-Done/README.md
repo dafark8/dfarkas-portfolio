@@ -1,4 +1,4 @@
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)
 # From Six Products to Four: Using Jobs to Be Done to Focus a Portfolio
 
 ## Executive Summary
@@ -43,4 +43,4 @@ And at Capital One this resulted in:
 - **Pair the map with a ritual.** The job map set direction; the monthly listening sessions kept it honest as the market changed.
 - **One map may not fit every executor.** In my current discovery work, different roles own different parts of the process. That points to several job maps, one per executor, rather than one map with each area as a step.
 
-[Back Home](../README.md)
+[Back Home](../../README.md) | [All Case Studies](../README.md)

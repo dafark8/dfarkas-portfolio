@@ -1,4 +1,4 @@
-[Back to Skills](../README.md)
+[Back to Agentic Skills](../README.md)
 
 # Workforce multipliers
 

@@ -15,7 +15,7 @@ I started with a Gemini Gem that decides whether a task should be built as a Gem
 * My early experience was heavily weighted toward Gemini, so the Gem-versus-skill verdict logic below reflects that period. The sorting question is now less useful than the scaling question.
 
 ### Samples 
-This approach shaped my [Heuristic Review skill](heuristic-review/SKILL.md) and the [Survey Evaluation Gem](Survey-Evaluation-Gem.md), which became the `/survey` skill. Related case study: [Agentic ResOps](../Case-Study-4-Agentic-ResOps/README.md).
+This approach shaped my [Heuristic Review skill](heuristic-review/SKILL.md) and the [Survey Evaluation Gem](Survey-Evaluation-Gem.md), which became the `/survey` skill. Related case study: [Agentic ResOps](../Case-Studies/Case-Study-4-Agentic-ResOps/README.md).
 
 ## The Markdown (original Gemini Gem prompt)
 ``` 
@@ -54,6 +54,6 @@ Professional, collaborative, and analytical. Use language familiar to UX and Pro
 
 ````
 
-[Back to Skills](README.md) | [Back Home](../README.md)
+[Back to Agentic Skills](README.md) | [Back Home](../README.md)
 
 

@@ -1,4 +1,4 @@
 .DS_Store
 
 # Raw e2e skill-test files: local reference only (David, 2026-12-21). Expose curated parts later via sample-run/ if needed.
-Case-Study-4-Agentic-ResOps/e2e-study/
+e2e-study/

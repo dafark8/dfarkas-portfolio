@@ -1,6 +1,6 @@
 [Back Home](../README.md)
 
-# Skills
+# Agentic Skills
 
 Reusable AI skills for UX research. Each skill is a folder with a `SKILL.md` and, where needed, supporting `agents/`, `context/`, `references/`, and `examples/` files. They are written for Claude Code and stored as plain markdown, so they can be adapted to other AI tools.
 
