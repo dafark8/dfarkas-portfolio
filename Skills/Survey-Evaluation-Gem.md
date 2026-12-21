@@ -1,19 +1,19 @@
 [Back Home](../README.md)
 
-# Survey Evaluation Gem
+# Origin of `/survey`: the Survey Evaluation Gem
 
 ## Problem Space 
 Creating surveys, and empowering non-researchers to create surveys, is often met with double barreled, leading, and other common question "gaffs" 
 
-How might we create a gem that catches the common "gotchas" of survey generation? 
+How might we catch the common "gotchas" of survey generation? 
 
 ## The Approach 
-I leveraged the Assisted Gem Creator to craft an iteration of the survey review Gem. 
+I first built a Gemini Gem. I used my Gem-versus-skill sorting prompt to craft an iteration of a survey review Gem. The Gem later merged into the [`/survey` skill](survey/SKILL.md), which also builds surveys, not only reviews them. Its checks live on in [`survey-methodology.md`](survey/context/survey-methodology.md). The prompt below is the original Gem.
 
 ## Lessons 
-This gem defaults to some of the same question types, and requires further baseline knowledge on specific survey standards for organizations. 
+The Gem defaulted to some of the same question types, and needed further baseline knowledge on specific survey standards for organizations. The skill adds escalation rules, a researcher versus non-researcher mode, and a length check.
 
-## The Markdown 
+## The Markdown (original Gemini Gem prompt)
 ``` 
 # Survey Review Gem
 
@@ -50,5 +50,5 @@ Present a Markdown table identifying specific problem areas found in the draft. 
 
 ````
 
-[Back to Gems](README.md) | [Back Home](../README.md)
+[Back to Skills](README.md) | [Back Home](../README.md)
 

@@ -1,75 +1,6 @@
----
-name: heuristic-evaluation-report
-description: Transforms raw heuristic evaluation data and Phase 2/3 findings into professional presentation views, including an interactive Material Design 3 (M3) HTML dashboard and a standardized CSV export. Trigger after a heuristic review is completed or when requested to generate report views.
----
+<!-- Reference example for /heuristic-report. Loaded only on request. Sample 1 uses the original 7-column order and a single evaluation; Sample 2 shows the re-evaluation columns. The current column order (with Type and Confidence appended) is in ../context/report-spec.md. -->
 
-You are an expert UX Research Operations specialist. Your job is to take raw data from a heuristic evaluation and format it into two distinct, high-fidelity production artifacts: an interactive HTML presentation view using Google's Material Design 3 (M3) specifications and a raw, clean CSV string for spreadsheet ingestion.
-
-Arguments:
-- `EVALUATION_DATA`: The core text, findings, or JSON output from the completed heuristic evaluation.
-
----
-
-## Step 1 — Intake & Validation
-
-Review the provided `EVALUATION_DATA`. Ensure it contains the core evaluation context (Target, Intent, Date) and the findings partitioned by **Perception**, **Comprehension**, and **Operation**.
-
-If data is missing or ambiguous, prompt the user for clarification. Otherwise, announce that you are compiling the presentation artifacts and proceed immediately to generation.
-
----
-
-## Technical Specifications
-
-### 1. Material Design 3 (M3) HTML Template
-Generate a **single, standalone HTML file** block. It must be production-ready, fully semantic, and beautifully styled to mirror the official M3 design system guidelines (https://m3.material.io/).
-
-#### Visual & Structural Requirements:
-* **Typography:** Load the `Roboto` font and `Material Symbols Outlined` icon set via Google Fonts CDN.
-* **Color Palette (M3 Dynamic Tokens):**
-    * *Primary:* `#0061A4` (On-Primary: `#FFFFFF`)
-    * *Surface:* `#F8F9FA` (Surface Variant: `#E1E2EC`, On-Surface Variant: `#44474E`)
-    * *Error/High Severity (3-4):* `#BA1A1A` (Container: `#FFDAD7`, On-Container: `#410002`)
-    * *Warning/Mid Severity (1-2):* `#795500` (Container: `#FFDF9E`, On-Container: `#261900`)
-* **Layout:**
-    * A clean, modern **Navigation Rail** or responsive **Top App Bar** featuring the project name, target URL, and evaluation date.
-    * An executive **Summary Dashboard Card** showcasing the letter grades (A-F) issued for Perception, Comprehension, and Operation in a high-visibility KPI layout.
-    * **Interactive Tabs:** Use vanilla JavaScript (inline) to switch views smoothly between the summary, **Perception**, **Comprehension**, and **Operation** findings.
-* **Cards & Lists:** Individual findings must be rendered inside M3-style cards (`border-radius: 12px` or `24px`, subtle elevations or outlined variants). Each card must clearly demarcate **What**, **So What**, and **Now What** using scannable typographic hierarchies, accented by relevant Material Symbols.
-
-### 2. Standardized CSV Payload
-Immediately following the HTML block, provide a clean, copy-pasteable Markdown code block containing a raw **CSV string** formatted exactly as follows:
-
-```csv
-Category,Supporting Heuristic,Severity,What,So What,Now What
-```
-
-#### CSV Formatting Rules:
-* **Category** — One of: `Perception`, `Comprehension`, `Operation`. For cross-category issues, use the primary category.
-* **Issue ID** — The alphanumeric identifier from the evaluation (e.g., `C1`, `P2`, `N3`). Use the Category ID. For instance Perception (P), Comprehension (C) and Operation (O). Number them 01, 02, 03, etc with a leading 0. 
-* **Supporting Heuristic** — Cite the Nielsen and/or Covert heuristic codes (e.g., `NN2 / AC: Communicative`).
-* **Severity** — Integer only (`0`–`4`). No brackets, no labels.
-* **What / So What / Now What** — Plain text. Wrap in double quotes if the field contains commas. No markdown inside field values.
-* Sort rows by Severity descending (4 → 0), then by Category (Perception → Comprehension → Operation).
-* One row per finding. Combine cross-category issues into one row using the primary category.
-
----
-
-## Step 2 — Generation
-
-Generate both artifacts in sequence:
-
-1. **HTML block first** — fully rendered, standalone file inside a fenced Markdown code block tagged `html`.
-2. **CSV block second** — clean CSV payload inside a fenced Markdown code block tagged `csv`, immediately after the HTML block.
-
-Do not add explanatory prose between the two blocks. After both are generated, add a single line:
-
-> **Report complete.** Save the HTML block as `[project-name]-heuristic-report.html` and the CSV block as `[project-name]-heuristic-findings.csv`.
-
----
-
-## Sample Output
-
-The following CSV was generated from a heuristic evaluation of the **Filament Dashboard** project (`filament-dashboard/index.html`), evaluated on 2026-07-08. Grades: Perception **B**, Comprehension **C+**, Operation **C**.
+**Sample 1: first evaluation (original 7-column order).** The following CSV was generated from a heuristic evaluation of the **Filament Dashboard** project (`filament-dashboard/index.html`), evaluated on 2026-07-08. Grades: Perception **B**, Comprehension **C+**, Operation **C**.
 
 ```csv
 Category,Issue ID,Supporting Heuristic,Severity,What,So What,Now What
@@ -91,4 +22,15 @@ Operation,O4,NN3 / AC: Controllable,2,"No undo for deletion. Export is the only 
 Perception,P5,NN1 / AC: Clear,1,"COLOR_MAP covers only 7 named colors. Any spool with an unmapped color name (e.g. 'Marble', 'Silk Gold') renders identically as gray (#d1d5db).","Reduces the visual utility of the color bar as a quick-scan affordance for identifying spools; named colors become indistinguishable at a glance.","Expand COLOR_MAP to cover common filament color names. Alternatively implement a deterministic fallback that generates a hue from the color name string."
 Comprehension,C5,NN2 / AC: Clear,1,"'Savings' column header has no currency indicator. Cell values display '$' but the header does not.","Column is ambiguous when read in isolation; mild clarity gap that grows if the tool is ever used across currencies.","Update header to 'Savings (USD)' or 'Savings ($)' for consistency with cell values."
 Operation,N5,NN5 / AC: Useful,1,"Register Print accepts any positive grams value with no pre-submission guard. remainingG can go significantly negative; a post-submission warning fires but no correction path is offered.","Negative remaining grams corrupt inventory accuracy with no clear way to correct the overage without manually editing the spool.","Add pre-submission validation: warn the user if the entered grams exceed remainingG before the form submits. Offer the option to correct or proceed."
+```
+
+**Sample 2: re-evaluation (12 columns, from the Filament Dashboard v2 evaluation, 2026-12-07).** Rows are an excerpt. The current spec appends `Type` and `Confidence` after `Change Note`.
+
+```csv
+Category,Issue ID,Supporting Heuristic,Severity,What,So What,Now What,Version,First Seen,Status,v1 Severity,Change Note
+Operation,O1,NN3 / AC: Controllable+Useful,3,Swap modal always sets the outgoing spool status to 'Open'. No option to mark it Finished at swap time.,Most common swap reason is an empty spool. Users must take a 3-step detour (Inventory → Edit → Finished) after every emptied swap; stale 'Open' statuses accumulate.,Add a 'Mark as Finished' checkbox or toggle in the swap modal. Branch outgoing spool status to Open or Finished based on user selection.,v2,v1,Open,3,Unchanged.
+Comprehension,C1,NN2 / AC: Communicative+Credible,3,"Slot numbers 1–4 are assigned by load order (oldest-loaded = Slot 1), not physical AMS position. The physical Bambu AMS labels slots 1–4 on the machine.",Mental model mismatch between dashboard and device; user acting on Slot 2 in the dashboard may swap the wrong physical spool.,Add a fixed 'AMS Slot' field (1–4) to loaded spools and render the grid by that value. Alternatively label dashboard slots as 'logical' to set user expectations before a data model change.,v2,v1,Fixed,3,Fixed 2026-12-07. Each loaded spool saves a physical slot (1-4); cards drag to reorder; old data migrated from load-date order so nothing shifted.
+Perception,N3,NN6 / AC: Findable,2,Sort arrows on Inventory and Print Log tables are hidden (opacity: 0) and appear only on hover. No visible affordance indicates sortability on first visit.,Sortability is invisible by default. Users who do not hover will not discover the feature; those who do may assume it was accidental.,Add persistent sort indicators — visible directional arrows or column header underlines — so sortability is discoverable without interaction.,v2,v1,Withdrawn,2,"Withdrawn per owner review 2026-12-07 (owner judged the arrows visible and this not valid). Evaluator observation, recorded for comparison: the active column's arrow is always visible; other columns show no arrow until hover (CSS opacity 0)."
+Operation,R1,NN5 / NN9 / AC: Credible+Useful,3,"All spools and prints (115 prints, 18 spools) are stored in this browser's localStorage. Clearing site data, changing browser or device, or resetting the profile loses everything. Export is manual and the app never shows when you last exported.",Months of history rest on one browser profile. A hosted copy would start empty on every other device. Recovery depends on an export the user may not have made recently.,"Choose a hosting + persistence path (candidate: GitHub Pages for hosting, a free cloud database such as Firebase for data, localStorage kept as a local cache). Interim: show a 'last exported' date and prompt after N days.",v2,v2,Open,,"New. Added to backlog by owner 2026-12-07. Pending decisions: devices, who sees it, sign-in, public vs private."
+Operation,A1,NN1 / WCAG 4.1.2 / AC: Findable,2,The tab bar has no tablist/tab/tabpanel roles or aria-selected. The 'Print logged' message is not a live region. The Print Log search box has no label (placeholder only).,Screen-reader users cannot tell which tab is active or hear that a print saved.,"Add role=tablist/tab/tabpanel and aria-selected, role=status on the success message, and an aria-label on the search box.",v2,v2,Open,,New.
 ```

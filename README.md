@@ -13,7 +13,7 @@ UX research and strategy leader who maps how work actually gets done and turns i
 [Agentic ResOps](Case-Study-4-Agentic-ResOps/README.md) 
 
 ### Resources
-[Agentic Skills & Gems](Sample-Gems/README.md)  
+[Skills](Skills/README.md)  
 
 ## Work History 
 <details>
@@ -27,7 +27,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 - Implemented scalable research frameworks for pilot studies and longitudinal advisory boards, streamlining research-operations and ongoing, iterative feedback mechanisms. 
 - Led qualitative research and formal JTBD discovery (Strategyn playbook) to find root causes of friction in knowledge authoring and discovery, informing prioritization and scope. 
 - Partner with product managers, engineering, AI/ML, eData, and ResearchOps teams across product pillars, turning research into shared requirements and business strategy.
-- Run AI-enabled POCs and build reusable workforce multipliers [public examples](Sample-Gems/README.md) for survey review, overlap detection, and weekly status, paired with organization skills for synthesis, heuristic analysis, and insight retrieval, saving an estimated 5-10 hours per team each week with adoption across 5+ departments.
+- Run AI-enabled POCs and build reusable workforce multipliers [public skills](Skills/README.md) for survey review, overlap detection, and weekly status, paired with organization skills for synthesis, heuristic analysis, and insight retrieval, saving an estimated 5-10 hours per team each week with adoption across 5+ departments.
 - Audited 500+ research requests to surface existing work and knowledge, cutting new requests by 80%.
 - Triangulate UMUX-Lite, developer sentiment surveys, Slack listening, and continuous discovery interviews across developer tools and 5 DevX pillars, finding root causes that shape roadmaps.
 </details>

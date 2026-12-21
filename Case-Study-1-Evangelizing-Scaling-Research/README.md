@@ -36,7 +36,7 @@ At Bright MLS, I worked directly with product leads, joining monthly customer ca
 At Capital One, I scaled democratization in Developer Experience through facilitated and self-service training and collaborated across the business, leading to more focused research questions and actionable insights. Key results included:
 - Office hours and coaching averaging three consultations a week
 - Audited 500+ research requests to surface existing work, cutting new requests by 80%
-- Built Claude Code skills that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments [public examples](../Sample-Gems/README.md)
+- Built Claude Code skills that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments [public skills](../Skills/README.md)
 
 ## The Impact (The Now What)
 The impact varied by organization, but three themes held across all three: 
@@ -48,7 +48,7 @@ The impact varied by organization, but three themes held across all three:
 ## Lessons Learned 
 Most critically over these experiences, AI tools have become more embedded in our workflow. 
 
-While I started as an AI skeptic, I have quickly become an advocate as I see the value of leveraging Gemini Gems and Claude Code. This includes gems and skills that: 
+While I started as an AI skeptic, I have quickly become an advocate as I see the value of leveraging Gemini Gems and Claude Code. This includes skills that: 
 - Evaluate survey quality
 - Converse with researchers on refining quality research questions 
 - Turn research needs into standard research plans 

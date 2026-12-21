@@ -1,20 +1,23 @@
 [Back Home](../README.md)
 
-# AI Assisted Gem Design
+# Scaling and Degrading Skills as Models Improve
 
 ## Problem Space 
-Understanding how to write agentically is difficult and often takes trial and error. How might we create a Gem to help streamline the process of making Gems that provide the outputs you need? 
+Writing agentic instructions takes trial and error, and the instructions age. As models improve, some of what a skill spells out becomes unnecessary, and some of it becomes the only thing keeping output reliable. How do I decide what a skill needs now, and what to remove later?
 
 ## The Approach 
-I engaged with Gemini in a conversation to make a Gem that determines if something should be created as a Gemini Gem or a Claude skill. 
+I started with a Gemini Gem that decides whether a task should be built as a Gemini Gem or a Claude skill. It asks about objective, goal, input, and audience, tracks its confidence, and gives a verdict with a rationale. The prompt is kept below as the historical artifact.
 
 ## Lessons 
-My experience is heavily weighted in Gemini, and I need to continue to refine the qualifications of what makes a good Gemini Gem vs a Claude (or other agentic) workflow 
+* **Scale up what a model cannot yet do alone:** gates (PII, escalation), confirmation steps, file naming, and rules that keep outputs traceable to their sources.
+* **Degrade what a model now does well:** long step-by-step scaffolding, repeated reminders, and format instructions a newer model follows without being told.
+* **Test, don't assume.** Run the skill on a fictional study after each model change. Remove an instruction only when the output holds without it.
+* My early experience was heavily weighted toward Gemini, so the Gem-versus-skill verdict logic below reflects that period. The sorting question is now less useful than the scaling question.
 
 ### Samples 
-I leveraged this to create my [Heuristic Evaluation Skill](Sample-Gems/Heuristic-Evaluation-Skill.md), [Survey Evaluation Gem](Sample-Gems/Survey-Evaluation-Gem.md), as well as my [Meal Prep Planner App]()
+This approach shaped my [Heuristic Review skill](heuristic-review/SKILL.md) and the [Survey Evaluation Gem](Survey-Evaluation-Gem.md), which became the `/survey` skill. Related case study: [Agentic ResOps](../Case-Study-4-Agentic-ResOps/README.md).
 
-## The Markdown 
+## The Markdown (original Gemini Gem prompt)
 ``` 
 # Role: Assisted Gem Design 
 
@@ -51,6 +54,6 @@ Professional, collaborative, and analytical. Use language familiar to UX and Pro
 
 ````
 
-[Back to Gems](README.md) | [Back Home](../README.md)
+[Back to Skills](README.md) | [Back Home](../README.md)
 
 

@@ -1,17 +1,14 @@
 ---
 name: discussion-guide-template
-description: Structured discussion guide for qualitative UX research sessions. Covers user interviews, concept testing, usability testing, and contextual inquiry. Inherits context from skill-research-plan when invoked as part of a study.
+description: Session guide template for the discussion-guide skill. Session header, introduction, consent, warm-up, method sections (interview with contextual-inquiry subtype, concept test, usability test), and closing.
+version: 0.1.0
+status: draft
+last-updated: 2026-12-18
 ---
-A discussion guide template to be used independently or in conjunction with skill-research-plan. Covers four qualitative methods: user interviews, concept testing, usability testing, and contextual inquiry.
 
-When invoked from skill-research-plan, the following fields are pre-populated from the research plan:
-- Study Name (from product/feature context)
-- Researcher Name (from Team section)
-- Research Question (from Step 3)
-- Participant profile (from Participants section)
-- Method (from Method Selection)
+**How this loads.** `/discussion-guide` copies this template, keeps the Session Header, Introduction, Consent, Warm-Up, ONE Main Discussion section, and Closing, and deletes the other method sections. Fields pre-filled from a research plan: Study Name, Researcher, Method, Research Question, Participant Profile. Anything unknown stays a bracketed placeholder. Consent and recording statements are bracketed until the team confirms them.
 
-Arguments: $ARGUMENTS
+Variants: `interview` (IDI, with the contextual-inquiry subtype section), `concept-test`, `usability-test`.
 
 ---
 
@@ -23,7 +20,7 @@ Arguments: $ARGUMENTS
 |---|---|
 | Study Name | [Inherited from research plan, or enter manually] |
 | Researcher | [Inherited from research plan, or enter manually] |
-| Method | [Inherited from research plan: User Interviews / Concept Testing / Usability Testing / Contextual Inquiry] |
+| Method | [Inherited from research plan: In-depth Interviews (incl. contextual inquiry) / Concept Testing / Usability Testing] |
 | Research Question | [Inherited from Step 3 of research plan, or enter manually] |
 | Participant # | [P-___] |
 | Participant Profile | [Inherited from Participants section of research plan, or enter manually] |
@@ -74,7 +71,7 @@ Before we get into the main topic, I'd like to start with a few questions to get
 
 ---
 
-### Method: User Interviews
+### Method: In-depth Interviews (IDI)
 *Suggested time: 40–45 minutes of a 60-minute session / 20–25 minutes of a 30-minute session*
 *Use for: exploring mental models, attitudes, needs, and behaviors. Open-ended. No prototype or task required.*
 
@@ -99,6 +96,12 @@ Before we get into the main topic, I'd like to start with a few questions to get
 ### Method: Concept Testing
 *Suggested time: 35–40 minutes of a 60-minute session / 20 minutes of a 30-minute session*
 *Use for: evaluating reactions to early concepts or design directions before build. Two or more concepts are presented.*
+*Note: analysis and reporting support for concept testing is pending. Take concept testing to a researcher.*
+
+**Inputs (from the research plan's `## Concept Testing Inputs`, or ask):**
+- **Needs** being evaluated: [Name: short description, one per line]
+- **Concepts** shown: [Name: short description, one per line]
+*(Use the needs to word CT5 and CT6 in the participant's own terms.)*
 
 **Before showing concepts — set context:**
 > In a moment, I'm going to show you [number] design concepts. These are early ideas, not finished products. I'm interested in your honest reaction — what works, what doesn't, and what questions come to mind. There are no right or wrong answers.
@@ -132,6 +135,10 @@ Before we get into the main topic, I'd like to start with a few questions to get
 *Suggested time: 35–45 minutes of a 60-minute session / 20–25 minutes of a 30-minute session*
 *Use for: evaluating task performance and identifying usability issues with a prototype or live product.*
 
+**Inputs (from the research plan's `## Usability Test Inputs`, or ask):**
+- **Key tasks:** [List: one per task]
+- **Success criteria:** [Completion, time, errors, confidence, per task]
+
 **Think-aloud instruction:**
 > As you work through each task, I'd like you to think out loud — tell me what you're looking for, what you're clicking, and what you're thinking as you go. If you get stuck, narrate that too — it's exactly the kind of thing we need to hear. I won't be able to help you complete tasks, but I'm here to listen.
 
@@ -152,7 +159,8 @@ Before we get into the main topic, I'd like to start with a few questions to get
 
 ---
 
-### Method: Contextual Inquiry
+### IDI subtype: Contextual Inquiry
+*Add this section to the IDI guide (or use it in place of U1-U7) when sessions happen in the participant's own setting.*
 *Suggested time: 40–50 minutes of a 60-minute session*
 *Use for: observing users in their natural context, understanding real behaviors and environment. Best conducted in the participant's workspace if possible.*
 
