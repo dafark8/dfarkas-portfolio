@@ -34,7 +34,7 @@ I rebuilt personal versions of 13 skills, informed by organization drafts. Nine 
 | **17 feedback items** | 7 ideas, 5 wording, 2 missing steps, 2 bugs, 1 "works well" |
 | **10 edits applied** | Mostly confirmation questions that were vague, lacked the text under review, or rejected plain approvals like "confirm" |
 | **Applied, pending full retest** | All 10 edits are applied; a full retest is pending. Treat the edited skills as unverified until then |
-| **Two bugs found in the pilot** | Agent instruction files were never loaded ("delegate to the agent" gave no file path), and one context-file path was incomplete. Both fixed and re-tested before release |
+| **Two bugs found in the pilot** | Agent instruction files were never loaded ("delegate to the agent" gave no file path), and one context-file path was incomplete. Both fixed and pending retest |
 | **Works well** | The PII gate stopped the survey analysis when a file with names and emails turned up after the researcher had confirmed |
 
 **A design decision from the run: quote policy.** Coded notes produce summaries by default. The researcher confirms, per quoted passage, whether it is a direct quote. Three consistent answers in one file set that file's default. Moderator observations (italics) and team ideas (`IDEA`) are logged as researcher markup, never as participant wants or needs.
