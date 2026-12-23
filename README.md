@@ -5,7 +5,7 @@
 * [Agentic Skills](Skills/README.md)
 
 # Who is David Farkas?  
-UX research and strategy leader who maps how work actually gets done and turns it into decisions. Builds and scales research practices, embeds with teams in regulated financial services and federal programs, and partners with engineering and AI/ML teams. Cut duplicate product offerings from 6 to 4 at Bright MLS and new research by 80% at Capital One by surfacing existing work through JTBD and agentic tooling. Recruited the first four researchers at Cisco. Co-author of *UX Research* (O'Reilly), author of *Collaborative Improv*, and cohost of Sensemaking Community History.
+UX research and strategy leader who maps how work actually gets done and turns it into decisions. Builds and scales research practices, embeds with teams in regulated financial services and federal programs, and partners with engineering and AI/ML teams. Cut duplicate product offerings from 6 to 4 at Bright MLS with a Jobs to Be Done job map, and new research by 80% at Capital One by surfacing existing work with agentic tooling. Recruited the first four researchers at Cisco. Co-author of *UX Research* (O'Reilly), author of *Collaborative Improv*, and cohost of Sensemaking Community History.
 
 ## Work History 
 <details>
@@ -16,8 +16,8 @@ UX research and strategy leader who maps how work actually gets done and turns i
 Embedded with Developer Experience teams in a regulated financial institution, mapping workflows and unmet needs and connecting them to business strategy and impact. This includes:
 - Leads team of UX Researchers focused on internal developer experience (DevX) tools and workflows supporting 20+ designers across 5 product pillars including CI/CD, testing, artificial intelligence (AI). 
 - Standardized coaching, office hours, and democratization within DevX leading to an average of three consultations per week and empowering designers to execute evaluative research independently. 
-- Implemented scalable research frameworks for pilot studies and longitudinal advisory boards, streamlining research-operations and ongoing, iterative feedback mechanisms. 
-- Led qualitative research and formal JTBD discovery (Strategyn playbook) to find root causes of friction in knowledge authoring and discovery, informing prioritization and scope. 
+- Ran 5 pilot groups over a year that grew, with ResearchOps, into an ongoing continuous discovery and listening program with longitudinal advisory boards.
+- Led qualitative research and formal JTBD discovery (Strategyn playbook), including a nine-phase job map on the product development lifecycle that exposed overlap and gaps across developer tools, informing a shift from separate products to platforms. 
 - Partner with product managers, engineering, AI/ML, eData, and ResearchOps teams across product pillars, turning research into shared requirements and business strategy.
 - Run AI-enabled POCs and rebuild personal versions of research skills, informed by organization drafts ([public skills](Skills/README.md)), for research plans, discussion guides, surveys, synthesis, heuristic review, and insights-to-action. Built Jira-based workforce multipliers for weekly status and research-overlap detection, saving an estimated 5-10 hours per team each week with adoption across 5+ departments.
 - Audited 500+ research requests to surface existing work and knowledge, cutting new research by 80% within six months.
@@ -31,7 +31,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 
 - Led design and research through collaboration with Customer Advocacy, Marketing, and Product teams.
 - Introduced Jobs to Be Done and a 9-phase end-to-end job map, plotting every product to show where needs were over-served or unserved, cutting duplicate offerings from 6 to 4 and directing funding to two unserved phases.
-- Identified and onboarded vendors for research ops (e.g., Maze) tripling generative and evaluative research. 
+- Evaluated, selected, and onboarded research-operations tooling (e.g., Maze), tripling generative and evaluative research velocity to inform product decisions.
 - Launched monthly customer listening sessions open to the full product team, winning product manager buy-in so customer feedback reached roadmap decisions. Ran the program hands-on by conducting interviews, card sorts, and both moderated and unmoderated studies. 
 </details>
 
@@ -45,7 +45,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 - Established new research practice recruiting the first four researchers.
 - Partnered with product design, strategy, engineering, and business stakeholders to explore, define, prioritize, and validate internal seller-tool workflows improving business alignment and process efficiencies. 
 - Implemented team-wide knowledge base (wiki) demonstrating research findings and providing self-service tools. 
-- Scaled ResearchOps (ResOps), partnering on implementation of Qualtrics, UserTesting, Optimal Workshop, and CSAT metrics. 
+- Scaled ResearchOps, implementing Qualtrics (surveys), UserTesting (usability testing), and Optimal Workshop (card sorts and tree tests) with CSAT and impact tracking.
 - Implemented a biannual perceptions survey deployed to stakeholders to evaluate team’s impact. The survey measured a 15% increase in positive sentiment and repeat engagement in the period between FY23 Q4 and FY24 Q2. 
 - Empowered 100% of designers to conduct evaluative research, resulting in a 50% increase in planning for generative research. This informed decisions, independent practice, and improved product outcomes.
 </details>
@@ -59,8 +59,8 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 - Led mixed-methods and evaluative research for federal programs including NOAA and Medicaid's Children's Health Insurance Program (CHIP). 
 - Conducted heuristic evaluations and service design analysis identifying root causes of bottlenecks.
 - Managed a team of three UX researchers, acting as product manager on teams of 5 to 15 individuals.  
-- Contributed to tech challenges and business development ranging from $5M to $50M value. 
-- Introduced streamlined product vision workshop for distributed team collaboration.
+- Wrote research into federal proposals, contributing to business development valued at $5M to $50M.
+- Facilitated structured product vision workshops for distributed teams aligning stakeholders on problem scope, priorities, and delivery plans.
 </details>
 
 <details>
@@ -83,7 +83,7 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 Additional Experience 
 </summary>
 
-- Design & Strategy Lead, TAMMAN TECHNOLOGIES, Philadelphia PA, 01/2013 - 01/2014
+- Design & Strategy Lead, TAMMAN TECHNOLOGIES, Philadelphia PA, 01/2013 to 01/2014
 - Lead Designer, DELVE (formerly Bresslergroup), Philadelphia PA, 06/2012 to 01/2013 
 - Lead Designer, CAPGEMINI (formerly Electronic Ink), Philadelphia, PA, 01/2010 to 06/2012 
 - Designer, PNC BANK NA, Pittsburgh, PA, 07/2008 to 12/2009 
@@ -107,7 +107,7 @@ Cohost interviews capturing the oral history of sensemaking through specialist c
 
 **[Collaborative Improv](https://collaborativeimprov.wordpress.com/)**
 <br> Published June 2019 
-<br>Presented: Free Workshops 2020-21, IAC 2020, DCUX 2019, AYCL Library(UIE), PixelUp 2019, PhillyCHI 2019
+<br>Presented: Free Workshops 2020-21, IAC 2020, DCUX 2019, AYCL Library (UIE), PixelUp 2019, PhillyCHI 2019
 
 **[UX Research: Practical Techniques for Designing Better Products](https://www.oreilly.com/library/view/ux-research/9781491951286/)**
 <br> Published November 2016, O’Reilly, Co-author Brad Nunnally 
