@@ -35,13 +35,13 @@ At Bright MLS, I worked directly with product leads, joining monthly customer ca
 
 At Capital One, I scaled democratization in Developer Experience through facilitated and self-service training and collaborated across the business, leading to more focused research questions and actionable insights. Key results included:
 - Office hours and coaching averaging three consultations a week
-- Audited 500+ research requests to surface existing work, cutting new requests by 80%
+- Audited 500+ research requests to surface existing work, cutting new research by 80%
 - Built Jira-based workforce multipliers (weekly status, research overlap) that save an estimated 5 to 10 hours per team each week, adopted across 5+ departments, plus shareable research skills ([public skills](../../Skills/README.md))
 
 ## The Impact (The Now What)
 The impact varied by organization, but three themes held across all three: 
 
-- **Shorter loop from question to answer:** self-service skills and existing-work audits (80% fewer new requests at Capital One).
+- **Shorter loop from question to answer:** self-service skills and existing-work audits (80% less new research at Capital One).
 - **More people doing research:** 100% of Cisco designers running evaluative research; Bright MLS research tripled.
 - **Better research, not just more:** standard tools, templates, and review guardrails, so democratized studies hold up.
 
@@ -53,5 +53,11 @@ While I started as an AI skeptic, I have quickly become an advocate as I see the
 - Converse with researchers on refining quality research questions 
 - Turn research needs into standard research plans 
 - Build workforce multipliers that flag duplicate work, draft progress updates, and organize workflows for individuals and teams
+
+## Related Skills
+Personal versions, public in [Agentic Skills](../../Skills/README.md):
+- [`/research-plan`](../../Skills/research-plan/SKILL.md)
+- [`/survey`](../../Skills/survey/SKILL.md)
+- [Workforce multipliers](../../Skills/_workforce-multipliers/README.md) (described, not shared)
 
 [Back Home](../../README.md) | [All Case Studies](../README.md)

@@ -1,6 +1,6 @@
 ---
 name: governance-essentials
-description: Shared governance rules every research skill follows: PII, LRC alignment, AI disclosure, escalation, Acknowledged Flags, and data safety. Load at the start of any skill run.
+description: "Shared governance rules every research skill follows: PII, LRC alignment, AI disclosure, escalation, Acknowledged Flags, and data safety. Load at the start of any skill run."
 version: 0.1.0
 status: draft
 last-updated: 2026-12-18

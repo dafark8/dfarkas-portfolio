@@ -34,7 +34,7 @@ And at Capital One this resulted in:
 
 ## The Impact (The Now What)
 - **Prioritization got easier to explain.** Teams could show which phase of the customer's job a feature served, and why.
-- **"No" became defensible.** A documented rationale gave teams a clear answer when a request fell outside the plan. At Capital One, agentic overlap discovery paired with the job map surfaced decisions already made when a request came back.
+- **"No" became defensible.** A documented rationale gave teams a clear answer when a request fell outside the plan. At Capital One, [agentic overlap discovery](../../Skills/_workforce-multipliers/README.md) paired with the job map surfaced decisions already made when a request came back.
 - **Research moved upstream.** Design and research became partners in deciding what to build, not just how it looks.
 
 ## Lessons Learned

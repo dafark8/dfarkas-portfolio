@@ -5,7 +5,7 @@
 * [Agentic Skills](Skills/README.md)
 
 # Who is David Farkas?  
-UX research and strategy leader who maps how work actually gets done and turns it into decisions. Builds and scales research practices, embeds with teams in regulated financial services and federal programs, and partners with engineering and AI/ML teams. Cut duplicate product offerings from 6 to 4 at Bright MLS and new research requests by 80% at Capital One by surfacing existing work through JTBD and agentic tooling. Recruited the first four researchers at Cisco. Co-author of *UX Research* (O'Reilly), author of *Collaborative Improv*, and cohost of Sensemaking Community History.
+UX research and strategy leader who maps how work actually gets done and turns it into decisions. Builds and scales research practices, embeds with teams in regulated financial services and federal programs, and partners with engineering and AI/ML teams. Cut duplicate product offerings from 6 to 4 at Bright MLS and new research by 80% at Capital One by surfacing existing work through JTBD and agentic tooling. Recruited the first four researchers at Cisco. Co-author of *UX Research* (O'Reilly), author of *Collaborative Improv*, and cohost of Sensemaking Community History.
 
 ## Work History 
 <details>
@@ -19,8 +19,8 @@ Embedded with Developer Experience teams in a regulated financial institution, m
 - Implemented scalable research frameworks for pilot studies and longitudinal advisory boards, streamlining research-operations and ongoing, iterative feedback mechanisms. 
 - Led qualitative research and formal JTBD discovery (Strategyn playbook) to find root causes of friction in knowledge authoring and discovery, informing prioritization and scope. 
 - Partner with product managers, engineering, AI/ML, eData, and ResearchOps teams across product pillars, turning research into shared requirements and business strategy.
-- Run AI-enabled POCs and build reusable research skills ([public skills](Skills/README.md)) for research plans, discussion guides, surveys, synthesis, heuristic review, and insights-to-action. Built Jira-based workforce multipliers for weekly status and research-overlap detection, saving an estimated 5-10 hours per team each week with adoption across 5+ departments.
-- Audited 500+ research requests to surface existing work and knowledge, cutting new requests by 80%.
+- Run AI-enabled POCs and rebuild personal versions of research skills, informed by organization drafts ([public skills](Skills/README.md)), for research plans, discussion guides, surveys, synthesis, heuristic review, and insights-to-action. Built Jira-based workforce multipliers for weekly status and research-overlap detection, saving an estimated 5-10 hours per team each week with adoption across 5+ departments.
+- Audited 500+ research requests to surface existing work and knowledge, cutting new research by 80% within six months.
 - Triangulate UMUX-Lite, developer sentiment surveys, Slack listening, and continuous discovery interviews across developer tools and 5 DevX pillars, finding root causes that shape roadmaps.
 </details>
 

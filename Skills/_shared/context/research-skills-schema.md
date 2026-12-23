@@ -1,6 +1,6 @@
 ---
 name: research-skills-schema
-description: Shared definitions for the research skills: phases, method catalog (in progress), insight fields, Acknowledged Flags format, slash commands, and output type names. Load at the start of a skill run.
+description: "Shared definitions for the research skills: phases, method catalog (in progress), insight fields, Acknowledged Flags format, slash commands, and output type names. Load at the start of a skill run."
 version: 0.1.0
 status: draft
 last-updated: 2026-12-18
