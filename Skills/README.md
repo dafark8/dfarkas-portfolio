@@ -4,7 +4,7 @@
 
 Reusable AI skills for UX research. Each skill is a folder with a `SKILL.md` and, where needed, supporting `agents/`, `context/`, `references/`, and `examples/` files. They are written for Claude Code and stored as plain markdown, so they can be adapted to other AI tools.
 
-I rebuilt personal versions of these skills, informed by organization drafts. Nine are here; two Jira workforce multipliers are described but not shared.
+I rebuilt personal versions of these skills, informed by organization drafts. Nine are here; three workforce multipliers are described but not shared. 
 
 **Status key:** Piloted = run end to end on a fictional study (full retest of the December edits pending). Built = written and reviewed, not yet piloted. Incomplete = draft outline, labeled `[INCOMPLETE]`.
 
@@ -29,6 +29,7 @@ Shared rules (governance, file naming, definitions) live in [`_shared/context/`]
 ```mermaid
 flowchart LR
   subgraph internal["Internal at Capital One · described, not shared"]
+    ST["Slack to-do"]
     WS["Weekly status"]
     RO["Research overlap"]
   end
@@ -41,7 +42,7 @@ flowchart LR
   classDef internal fill:#f3f3f3,stroke:#999,stroke-dasharray:4 4,color:#555
   class RP,DG,SV,SA,SY,IA tested
   class HR,HP built
-  class WS,RO internal
+  class ST,WS,RO internal
 ```
 
 **Green** = piloted on a fictional study · **White** = built, not yet piloted · **Gray, dashed** = internal workforce multipliers (see [overview](_workforce-multipliers/README.md))
@@ -52,7 +53,7 @@ Each skill can also run on its own. Handoffs pass the previous skill's output fi
 
 | Item | Why |
 |---|---|
-| Jira workforce multipliers | Need a Jira connection and local setup. See the [overview](_workforce-multipliers/README.md). |
+| Workforce multipliers | Need a Jira or Slack connection and local setup. See the [overview](_workforce-multipliers/README.md).|
 
 ## Gemini Gem origins
 

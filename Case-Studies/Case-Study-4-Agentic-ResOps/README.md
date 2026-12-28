@@ -9,7 +9,7 @@ I treated this as a research-operations problem and built **agentic tools** to f
 ## Approach (The What)
 1. **Start with the work, not the tool.** I looked for the steps that were repetitive and rule-based enough to hand to an agent. They came from two places: senior leadership asking for weekly status and work-in-progress updates, and my own push to streamline intake and consultations.
 2. **Audit what we already know.** Using agentic tooling and Jobs to Be Done framing, I audited 500+ research requests and matched them to existing studies and knowledge. I paired the audit with mapping and prioritization exercises that looked at dependencies and cross-referenced known data (See [Case Study 3](../Case-Study-3-Jobs-to-be-Done/README.md))
-3. **Build small, reusable tools.** I built Jira-based workforce multipliers for weekly status and research overlap (used internally), and rebuilt personal versions of research skills for planning, discussion guides, surveys, synthesis, heuristic review, and insights-to-action. My public versions are in [Agentic Skills](../../Skills/README.md).
+3. **Build small, reusable tools.** I built workforce multipliers for weekly status and research overlap (Jira-based) and a Slack to-do (used internally), and rebuilt personal versions of research skills for planning, discussion guides, surveys, synthesis, heuristic review, and insights-to-action. My public versions are in [Agentic Skills](../../Skills/README.md).
 4. **Stay tool-agnostic.** I stored the work in plain, structured markdown with consistent front matter and tags, so it works across AI tools and survives tool changes.
 5. **Keep a person in the loop.** Every skill expects human review, and outputs point back to their sources so researchers can check them.
 
